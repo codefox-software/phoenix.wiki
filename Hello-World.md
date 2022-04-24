@@ -3,4 +3,9 @@ A [hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) progr
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
+<Program>
+    <Main>
+        <OutputConsole text_type="string" text="Hello, world!" />
+    </Main>
+</Program>
 ```
